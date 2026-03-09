@@ -63,3 +63,5 @@ logs/
 
 # Claude
 .claude/
+
+doc/
